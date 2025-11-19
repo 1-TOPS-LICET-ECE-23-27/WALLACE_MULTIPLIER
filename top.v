@@ -1,0 +1,37 @@
+module top(x,y,z);
+input[3:0]x,y;
+output[7:0]z;
+wire[4:0]ca;
+wire[15:0]p;
+wire[5:0]s,c;
+and a0(p[0],x[0],y[0]);
+and a1(p[1],x[1],y[0]);
+and a2(p[2],x[2],y[0]);
+and a3(p[3],x[3],y[0]);
+and a4(p[4],x[0],y[1]);
+and a5(p[5],x[1],y[1]);
+and a6(p[6],x[2],y[1]);
+and a7(p[7],x[3],y[1]);
+and a8(p[8],x[0],y[2]);
+and a9(p[9],x[1],y[2]);
+and a10(p[10],x[2],y[2]);
+and a11(p[11],x[3],y[2]);
+and a12(p[12],x[0],y[3]);
+and a13(p[13],x[1],y[3]);
+and a14(p[14],x[2],y[3]);
+and a15(p[15],x[3],y[3]);
+ha ha1(p[10],p[13],s[0],c[0]);
+ha ha2(p[9],p[12],s[1],c[1]);
+ha ha3(p[5],p[8],s[2],c[2]);
+fa fa1(p[1],p[14],c[0],s[3],c[3]);
+fa fa2(p[7],s[0],c[1],s[4],c[4]);
+fa fa3(p[6],p[3],s[1],s[5],c[5]);
+ha ha6(p[4],p[1],z[1],ca[0]);
+fa fa4(s[2],p[2],ca[0],z[2],ca[1]);
+fa fa5(s[5],c[2],ca[1],z[3],ca[2]);
+fa fa6(s[4],c[5],ca[2],z[4],ca[3]);
+fa fa7(s[3],c[4],ca[3],z[5],ca[4]);
+fa fa8(c[3],ca[4],p[15],z[6],z[7]);
+
+assign z[0]=p[0];
+endmodule

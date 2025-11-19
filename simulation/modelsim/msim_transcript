@@ -1,0 +1,68 @@
+# Reading pref.tcl
+# do w_mux_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/vlsi_exp_final/Wallance_mux {C:/vlsi_exp_final/Wallance_mux/fa.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:32:55 on Nov 19,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/vlsi_exp_final/Wallance_mux" C:/vlsi_exp_final/Wallance_mux/fa.v 
+# -- Compiling module fa
+# 
+# Top level modules:
+# 	fa
+# End time: 11:32:55 on Nov 19,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/vlsi_exp_final/Wallance_mux {C:/vlsi_exp_final/Wallance_mux/ha.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:32:56 on Nov 19,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/vlsi_exp_final/Wallance_mux" C:/vlsi_exp_final/Wallance_mux/ha.v 
+# -- Compiling module ha
+# 
+# Top level modules:
+# 	ha
+# End time: 11:32:56 on Nov 19,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/vlsi_exp_final/Wallance_mux {C:/vlsi_exp_final/Wallance_mux/top.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:32:56 on Nov 19,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/vlsi_exp_final/Wallance_mux" C:/vlsi_exp_final/Wallance_mux/top.v 
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 11:32:56 on Nov 19,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+C:/vlsi_exp_final/Wallance_mux {C:/vlsi_exp_final/Wallance_mux/top_tb.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:32:56 on Nov 19,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/vlsi_exp_final/Wallance_mux" C:/vlsi_exp_final/Wallance_mux/top_tb.v 
+# -- Compiling module top_tb
+# 
+# Top level modules:
+# 	top_tb
+# End time: 11:32:56 on Nov 19,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  top_tb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" top_tb 
+# Start time: 11:32:56 on Nov 19,2025
+# Loading work.top_tb
+# Loading work.top
+# Loading work.ha
+# Loading work.fa
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all

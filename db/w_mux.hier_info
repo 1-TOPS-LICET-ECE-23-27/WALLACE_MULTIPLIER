@@ -1,0 +1,165 @@
+|top
+x[0] => a0.IN0
+x[0] => a4.IN0
+x[0] => a8.IN0
+x[0] => a12.IN0
+x[1] => a1.IN0
+x[1] => a5.IN0
+x[1] => a9.IN0
+x[1] => a13.IN0
+x[2] => a2.IN0
+x[2] => a6.IN0
+x[2] => a10.IN0
+x[2] => a14.IN0
+x[3] => a3.IN0
+x[3] => a7.IN0
+x[3] => a15.IN0
+y[0] => a0.IN1
+y[0] => a1.IN1
+y[0] => a2.IN1
+y[0] => a3.IN1
+y[1] => a4.IN1
+y[1] => a5.IN1
+y[1] => a6.IN1
+y[1] => a7.IN1
+y[2] => a8.IN1
+y[2] => a9.IN1
+y[2] => a10.IN1
+y[3] => a12.IN1
+y[3] => a13.IN1
+y[3] => a14.IN1
+y[3] => a15.IN1
+z[0] << a0.DB_MAX_OUTPUT_PORT_TYPE
+z[1] << ha:ha6.port2
+z[2] << fa:fa4.port3
+z[3] << fa:fa5.port3
+z[4] << fa:fa6.port3
+z[5] << fa:fa7.port3
+z[6] << fa:fa8.port3
+z[7] << fa:fa8.port4
+
+
+|top|ha:ha1
+a => a1.IN0
+a => a2.IN0
+b => a1.IN1
+b => a2.IN1
+sum <= a1.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|ha:ha2
+a => a1.IN0
+a => a2.IN0
+b => a1.IN1
+b => a2.IN1
+sum <= a1.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|ha:ha3
+a => a1.IN0
+a => a2.IN0
+b => a1.IN1
+b => a2.IN1
+sum <= a1.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa1
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa2
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa3
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|ha:ha6
+a => a1.IN0
+a => a2.IN0
+b => a1.IN1
+b => a2.IN1
+sum <= a1.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa4
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa5
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa6
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa7
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top|fa:fa8
+a => a1.IN0
+a => a3.IN0
+b => a1.IN1
+b => a3.IN1
+cin => a2.IN1
+cin => a4.IN1
+sum <= a2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= a5.DB_MAX_OUTPUT_PORT_TYPE
+
+
